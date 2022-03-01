@@ -1,4 +1,14 @@
+# Installation
+0. I am assuming that you already have an MQTT broker setup if not instructions for setting it up in Home Assistant can be found [here](https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md).
+1. Install the plugin with the latest release from the [releases](https://github.com/Theo428/midi-mixer-mqtt/releases) page on github.
+2. Fill in the [settings](#settings) page in midi-mixer
+3. Start the plugin and hope for the best.
+4. Configure Home Assistant or other MQTT home automation service you want to use.
+  - Some examples of using the plugin with Home Assistant can be found [here](home-assistant)
+
 # Settings
+Here is a list of the settings that the plugin provides and some explanations for what they mean.
+
 
 ## Broker URL:Port
 This is the ip/url and port of the MQTT broker that you are using. Be sure to include the `mqtt://` in the beginning to ensure it finds the host.
