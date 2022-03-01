@@ -1,3 +1,4 @@
+# MIDI-Mixer MQTT Plugin
 Welcome to the wiki for the midi-mixer MQTT plugin. This plugin was designed to allow midi-mixer to interface with smart home devices through MQTT. 
 
 ## Getting Started 
@@ -8,7 +9,7 @@ Welcome to the wiki for the midi-mixer MQTT plugin. This plugin was designed to 
 3. Start the plugin and hope for the best.
 4. Configure Home Assistant or other MQTT home automation service you want to use.
 
-# Table of Contents
+## Table of Contents
 - [MIDI-Mixer Setup](midi-mixer-setup) WIP
 - [MQTT](mqtt) WIP
   - [Groups](mqtt-groups) WIP
