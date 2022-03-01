@@ -1,5 +1,5 @@
 # MIDI-Mixer MQTT
-- [MIDI-Mixer Setup](midi-mixer-setup) WIP
+- [MIDI-Mixer Setup](midi-mixer-setup)
 - [MQTT](mqtt) WIP
   - [Groups](mqtt-groups) WIP
   - [Buttons](mqtt-buttons) WIP
