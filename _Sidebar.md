@@ -1,5 +1,5 @@
 # MIDI-Mixer MQTT
-- [MIDI-Mixer Setup](midi-mixer-setup)
+- [MIDI-Mixer Setup](home)
 - [MQTT Info](mqtt)
   - [Home Assistant Discovery](Home-Assistant-Discovery)
 - [Home Assistant](home-assistant) WIP
