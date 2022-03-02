@@ -1,3 +1,14 @@
+# MIDI-Mixer MQTT Plugin
+Welcome to the wiki for the midi-mixer MQTT plugin. This plugin was designed to allow midi-mixer to interface with smart home devices through MQTT. 
+
+## Table of Contents
+- [MIDI-Mixer Setup](midi-mixer-setup)
+- [MQTT Info](mqtt)
+  - [Home Assistant Discovery](Home-Assistant-Discovery) WIP
+- [Home Assistant](home-assistant) WIP
+  - [Automations](ha-automations) WIP
+  - [Node Red](ha-nodered) WIP
+
 # Installation
 0. I am assuming that you already have an MQTT broker setup if not instructions for setting it up in Home Assistant can be found [here](https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md).
 1. Install the plugin with the latest release from the [releases](https://github.com/Theo428/midi-mixer-mqtt/releases) page on github.
