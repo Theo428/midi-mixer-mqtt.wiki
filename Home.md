@@ -15,7 +15,7 @@ Welcome to the wiki for the midi-mixer MQTT plugin. This plugin was designed to 
 2. Fill in the [settings](#settings) page in midi-mixer
 3. Start the plugin and hope for the best.
 4. Configure Home Assistant or other MQTT home automation service you want to use.
-  - Some examples of using the plugin with Home Assistant can be found [here](home-assistant)
+    - Some examples of using the plugin with Home Assistant can be found [here](home-assistant)
 
 # Settings
 Here is a list of the settings that the plugin provides and some explanations for what they mean.
