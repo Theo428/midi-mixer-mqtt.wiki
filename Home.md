@@ -5,9 +5,9 @@ Welcome to the wiki for the midi-mixer MQTT plugin. This plugin was designed to 
 - [MIDI-Mixer Setup](home)
 - [MQTT Info](mqtt)
   - [Home Assistant Discovery](Home-Assistant-Discovery)
-- [Home Assistant](home-assistant) WIP
+- [Home Assistant](home-assistant)
   - [Automations](ha-automations) WIP
-  - [Node Red](ha-nodered) WIP
+  - [Node Red](ha-nodered) Not Started
 
 # Installation
 0. I am assuming that you already have an MQTT broker setup if not instructions for setting it up in Home Assistant can be found [here](https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md).
